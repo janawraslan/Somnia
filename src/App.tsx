@@ -18,7 +18,7 @@ export default function App() {
 
   return (
     <main>
-      <h1>SleepSense</h1>
+      <h1>Somnia</h1>
       <form onSubmit={handleSubmit}>
         <label>Bedtime
           <input type="datetime-local" required value={bed} onChange={e => setBed(e.target.value)} />
