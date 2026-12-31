@@ -5,3 +5,4 @@ form { display: grid; gap: 16px; background: #161d3f; padding: 20px; border-radi
 label { display: grid; gap: 6px; }
 input, button { font: inherit; padding: 10px; border-radius: 8px; border: 1px solid #3b4378; }
 button { background: #7c6cf0; color: white; cursor: pointer; }
+article { background: #161d3f; padding: 16px; border-radius: 16px; margin-top: 12px; }
